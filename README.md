@@ -1,16 +1,18 @@
-## Hi there 👋
+# QUETTEON
 
-<!--
-**quetteon/quetteon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Tecnologia que transforma ideias em soluções digitais.**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Desenvolvimento de produtos digitais com foco em inovação, inteligência artificial e soluções úteis para desafios reais.
+
+### Áreas de atuação
+
+- Inteligência artificial e automação
+- Aplicações web e produtos digitais
+- Educação e tecnologia
+- Dados e soluções inteligentes
+
+---
+
+*Projetos e atualizações serão apresentados à medida que forem disponibilizados.*
